@@ -1,0 +1,11 @@
+student_id,name,age,email,course,marks
+101,Arun Kumar,20,arun@example.com,Python,85
+102,Priya Sharma,21,priya@example.com,Data Science,92
+103,Rahul Verma,,rahul@example.com,Python,78
+104,Sneha Reddy,22,sneha@example.com,SQL,
+102,Priya Sharma,21,priya@example.com,Data Science,92
+105,Karthik Raj,20,,Java,66
+106,Divya Nair,23,divya@example.com,,88
+107,Mohan Das,21,mohan@example.com,Python,74
+101,Arun Kumar,20,arun@example.com,Python,85
+108,Lakshmi Iyer,,lakshmi@example.com,SQL,95
